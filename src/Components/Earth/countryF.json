@@ -1,0 +1,3602 @@
+[
+  {
+    "Continent": "Asia",
+    "Area": "44,614,000 sq km",
+    "ContinentDesc": "The largest and most populous continent, home to diverse cultures, landscapes, and climates, from the Siberian tundra to the tropical rainforests of Southeast Asia.",
+    "Country": [
+      {
+        "Name": "Afghanistan",
+        "Population": 41128771,
+        "Capital": "Kabul",
+        "Description": "A landlocked mountainous country with the Hindu Kush range. Climate is arid to semiarid with cold winters and hot summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/afghanistan.png",
+          "flagColors": [
+            "#000000",
+            "#CE1126",
+            "#007A33"
+          ]
+        }
+      },
+      {
+        "Name": "Armenia",
+        "Population": 2777970,
+        "Capital": "Yerevan",
+        "Description": "A landlocked country in the South Caucasus with mountainous terrain. Climate is highland continental with hot summers and cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/armenia.png",
+          "flagColors": [
+            "#D90012",
+            "#0033A0",
+            "#F2A800"
+          ]
+        }
+      },
+      {
+        "Name": "Azerbaijan",
+        "Population": 10412651,
+        "Capital": "Baku",
+        "Description": "A country on the Caspian Sea with diverse landscapes from mountains to lowlands. Climate varies from subtropical to temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/azerbaijan.png",
+          "flagColors": [
+            "#0092C6",
+            "#CE1126",
+            "#00B04F"
+          ]
+        }
+      },
+      {
+        "Name": "Bahrain",
+        "Population": 1748296,
+        "Capital": "Manama",
+        "Description": "An island nation in the Persian Gulf with flat desert terrain. Climate is arid with hot, humid summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bahrain.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Bangladesh",
+        "Population": 171186372,
+        "Capital": "Dhaka",
+        "Description": "A densely populated country dominated by the Ganges-Brahmaputra delta. Climate is tropical monsoon with hot, humid summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bangladesh.png",
+          "flagColors": [
+            "#006A4E",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Bhutan",
+        "Population": 787424,
+        "Capital": "Thimphu",
+        "Description": "A Himalayan kingdom with mountainous terrain and forests. Climate ranges from subtropical in the south to alpine in the north.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bhutan.png",
+          "flagColors": [
+            "#FFD520",
+            "#FF4E12"
+          ]
+        }
+      },
+      {
+        "Name": "Brunei",
+        "Population": 449002,
+        "Capital": "Bandar Seri Begawan",
+        "Description": "A small nation on Borneo with coastal plains and mountains. Climate is tropical with high humidity year-round.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/brunei.png",
+          "flagColors": [
+            "#FFFF00",
+            "#000000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Cambodia",
+        "Population": 16767842,
+        "Capital": "Phnom Penh",
+        "Description": "A Southeast Asian country with the Mekong River and Tonle Sap lake. Climate is tropical monsoon with wet and dry seasons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/cambodia.png",
+          "flagColors": [
+            "#032EA1",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "China",
+        "Population": 1416162762,
+        "Capital": "Beijing",
+        "Description": "A vast East Asian nation with diverse landscapes from deserts to mountains to coastlines. Climate varies dramatically by region.",
+        "Currency": "Renminbi (CNY)",
+        "Area": "9,596,961 sq km",
+        "GDP": "17.82 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Great Wall",
+          "Terracotta Army",
+          "Kung Fu",
+          "Silk Road"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/china.png",
+          "flagColors": [
+            "#DE2910",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Cyprus",
+        "Population": 1251488,
+        "Capital": "Nicosia",
+        "Description": "A Mediterranean island with central plains and mountain ranges. Climate is Mediterranean with hot, dry summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/cyprus.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#D57800"
+          ]
+        }
+      },
+      {
+        "Name": "Georgia",
+        "Population": 3744385,
+        "Capital": "Tbilisi",
+        "Description": "A Caucasus country with mountains, valleys, and Black Sea coastline. Climate is humid subtropical to continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/georgia.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#FF0000"
+          ]
+        }
+      },
+      {
+        "Name": "India",
+        "Population": 1428627663,
+        "Capital": "New Delhi",
+        "Description": "A vast South Asian country with diverse landscapes from Himalayas to coastlines. Climate varies from tropical to temperate.",
+        "Currency": "Indian Rupee (INR)",
+        "Area": "3,287,263 sq km",
+        "GDP": "3.73 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Bollywood",
+          "Spices",
+          "Yoga"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/india.png",
+          "flagColors": [
+            "#FF9933",
+            "#FFFFFF",
+            "#138808"
+          ]
+        }
+      },
+      {
+        "Name": "Indonesia",
+        "Population": 275773800,
+        "Capital": "Jakarta",
+        "Description": "The world's largest archipelago with over 17,000 islands and volcanic terrain. Climate is tropical with monsoon seasons.",
+        "Currency": "Indonesian Rupiah (IDR)",
+        "Area": "Data not available",
+        "GDP": "1.48 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Bali",
+          "Komodo Dragons",
+          "Volcanoes",
+          "Gamelan Music"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/indonesia.png",
+          "flagColors": [
+            "#FF0000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Iran",
+        "Population": 86758304,
+        "Capital": "Tehran",
+        "Description": "A Middle Eastern country with mountains, deserts, and Caspian Sea coastline. Climate is mostly arid and semiarid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/iran.png",
+          "flagColors": [
+            "#239F40",
+            "#FFFFFF",
+            "#DA0000"
+          ]
+        }
+      },
+      {
+        "Name": "Iraq",
+        "Population": 45504560,
+        "Capital": "Baghdad",
+        "Description": "A country with desert plains, mountains, and the Tigris-Euphrates rivers. Climate is desert with hot summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/iraq.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Israel",
+        "Population": 9842068,
+        "Capital": "Jerusalem",
+        "Description": "A small Middle Eastern country with Mediterranean coastline and desert regions. Climate is Mediterranean to arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/israel.png",
+          "flagColors": [
+            "#0038B8",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Japan",
+        "Population": 123294513,
+        "Capital": "Tokyo",
+        "Description": "An island nation with mountainous terrain and volcanic activity. Climate is temperate with four distinct seasons.",
+        "Currency": "Japanese Yen (JPY)",
+        "Area": "377,975 sq km",
+        "GDP": "4.21 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Mount Fuji",
+          "Samurai culture",
+          "Anime & Manga",
+          "Bullet Trains"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/japan.png",
+          "flagColors": [
+            "#BC002D",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Jordan",
+        "Population": 11337052,
+        "Capital": "Amman",
+        "Description": "A Middle Eastern country with desert plateaus and the Jordan River valley. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/jordan.png",
+          "flagColors": [
+            "#000000",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Kazakhstan",
+        "Population": 20592571,
+        "Capital": "Nur-Sultan",
+        "Description": "A large Central Asian country with steppes, deserts, and mountains. Climate is continental with extreme temperature variations.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/kazakhstan.png",
+          "flagColors": [
+            "#00AFCA",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Kuwait",
+        "Population": 4310108,
+        "Capital": "Kuwait City",
+        "Description": "A small Gulf state with flat desert terrain. Climate is arid with extremely hot summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/kuwait.png",
+          "flagColors": [
+            "#007A3D",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Kyrgyzstan",
+        "Population": 7001762,
+        "Capital": "Bishkek",
+        "Description": "A mountainous Central Asian country with the Tian Shan range. Climate is continental with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/kyrgyzstan.png",
+          "flagColors": [
+            "#E4002B",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Laos",
+        "Population": 7633779,
+        "Capital": "Vientiane",
+        "Description": "A landlocked Southeast Asian country with mountains and the Mekong River. Climate is tropical monsoon.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/laos.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#002868"
+          ]
+        }
+      },
+      {
+        "Name": "Lebanon",
+        "Population": 5353930,
+        "Capital": "Beirut",
+        "Description": "A small Middle Eastern country with Mediterranean coastline and mountains. Climate is Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/lebanon.png",
+          "flagColors": [
+            "#ED1C24",
+            "#FFFFFF",
+            "#00A651"
+          ]
+        }
+      },
+      {
+        "Name": "Malaysia",
+        "Population": 34308525,
+        "Capital": "Kuala Lumpur",
+        "Description": "A Southeast Asian country on the Malay Peninsula and Borneo with tropical forests. Climate is tropical with monsoons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/malaysia.png",
+          "flagColors": [
+            "#CC0001",
+            "#FFFFFF",
+            "#010066"
+          ]
+        }
+      },
+      {
+        "Name": "Maldives",
+        "Population": 521021,
+        "Capital": "Malé",
+        "Description": "An island nation of coral atolls in the Indian Ocean. Climate is tropical with warm temperatures year-round.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/maldives.png",
+          "flagColors": [
+            "#D21034",
+            "#00751F",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Mongolia",
+        "Population": 3447157,
+        "Capital": "Ulaanbaatar",
+        "Description": "A landlocked country with vast steppes, deserts, and mountains. Climate is continental with harsh winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/mongolia.png",
+          "flagColors": [
+            "#0066CC",
+            "#C4272F",
+            "#FFD900"
+          ]
+        }
+      },
+      {
+        "Name": "Myanmar",
+        "Population": 55227143,
+        "Capital": "Naypyidaw",
+        "Description": "A Southeast Asian country with mountains, plains, and extensive coastline. Climate is tropical monsoon.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/myanmar.png",
+          "flagColors": [
+            "#FECB00",
+            "#34B233",
+            "#EA2839"
+          ]
+        }
+      },
+      {
+        "Name": "Nepal",
+        "Population": 30896590,
+        "Capital": "Kathmandu",
+        "Description": "A Himalayan country with the world's highest peaks including Mount Everest. Climate varies from tropical to arctic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/nepal.png",
+          "flagColors": [
+            "#DC143C",
+            "#003893"
+          ]
+        }
+      },
+      {
+        "Name": "North Korea",
+        "Population": 26069416,
+        "Capital": "Pyongyang",
+        "Description": "A mountainous East Asian country with limited arable land. Climate is temperate with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/north_korea.png",
+          "flagColors": [
+            "#024FA2",
+            "#FFFFFF",
+            "#ED1C27"
+          ]
+        }
+      },
+      {
+        "Name": "Oman",
+        "Population": 4644384,
+        "Capital": "Muscat",
+        "Description": "An Arabian Peninsula country with deserts, mountains, and extensive coastline. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/oman.png",
+          "flagColors": [
+            "#ED1C24",
+            "#FFFFFF",
+            "#009639"
+          ]
+        }
+      },
+      {
+        "Name": "Pakistan",
+        "Population": 240485658,
+        "Capital": "Islamabad",
+        "Description": "A South Asian country with diverse geography from mountains to deserts to coastline. Climate ranges from tropical to temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/pakistan.png",
+          "flagColors": [
+            "#01411C",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Palestine",
+        "Population": 5371230,
+        "Capital": "Ramallah",
+        "Description": "A territory with Mediterranean coastline and hilly interior. Climate is Mediterranean with hot, dry summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/palestine.png",
+          "flagColors": [
+            "#000000",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Philippines",
+        "Population": 117337368,
+        "Capital": "Manila",
+        "Description": "An archipelago of over 7,000 islands with volcanic mountains and tropical forests. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/philippines.png",
+          "flagColors": [
+            "#0038A8",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Qatar",
+        "Population": 2716391,
+        "Capital": "Doha",
+        "Description": "A small Gulf peninsula with flat desert terrain. Climate is arid with extremely hot, humid summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/qatar.png",
+          "flagColors": [
+            "#8B1538",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Russia",
+        "Population": 144444359,
+        "Capital": "Moscow",
+        "Description": "The world's largest country spanning eleven time zones with diverse landscapes. Climate varies from arctic to temperate.",
+        "Currency": "Russian Ruble (RUB)",
+        "Area": "17,098,242 sq km",
+        "GDP": "2.24 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Kremlin",
+          "Trans-Siberian Railway",
+          "Ballet",
+          "Vodka"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/russia.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#0039A6",
+            "#D52B1E"
+          ]
+        }
+      },
+      {
+        "Name": "Saudi Arabia",
+        "Population": 36408820,
+        "Capital": "Riyadh",
+        "Description": "A large Arabian Peninsula country dominated by desert. Climate is arid desert with extreme heat.",
+        "Currency": "Saudi Riyal (SAR)",
+        "Area": "Data not available",
+        "GDP": "1.10 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Mecca",
+          "Oil Industry",
+          "Desert Landscapes",
+          "Modern Skyscrapers"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/saudi_arabia.png",
+          "flagColors": [
+            "#006C35",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Singapore",
+        "Population": 6014723,
+        "Capital": "Singapore",
+        "Description": "A small island city-state with tropical vegetation. Climate is tropical with high humidity year-round.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/singapore.png",
+          "flagColors": [
+            "#ED2939",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "South Korea",
+        "Population": 51785790,
+        "Capital": "Seoul",
+        "Description": "A mountainous East Asian country with extensive coastline. Climate is temperate with four distinct seasons.",
+        "Currency": "South Korean Won (KRW)",
+        "Area": "Data not available",
+        "GDP": "1.71 trillion USD (2023 est.)",
+        "FamousFor": [
+          "K-pop",
+          "Technology",
+          "Kimchi",
+          "Seoul Tower"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/south_korea.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#C60C30",
+            "#003478"
+          ]
+        }
+      },
+      {
+        "Name": "Sri Lanka",
+        "Population": 23103565,
+        "Capital": "Colombo",
+        "Description": "An island nation with central highlands and coastal plains. Climate is tropical with monsoon seasons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/sri_lanka.png",
+          "flagColors": [
+            "#8B0000",
+            "#FFFF00",
+            "#00534E"
+          ]
+        }
+      },
+      {
+        "Name": "Syria",
+        "Population": 23227014,
+        "Capital": "Damascus",
+        "Description": "A Middle Eastern country with deserts, mountains, and Mediterranean coastline. Climate is mostly arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/syria.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Tajikistan",
+        "Population": 10143543,
+        "Capital": "Dushanbe",
+        "Description": "A mountainous Central Asian country with the Pamir range. Climate is continental with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/tajikistan.png",
+          "flagColors": [
+            "#006600",
+            "#FFFFFF",
+            "#CC0000"
+          ]
+        }
+      },
+      {
+        "Name": "Thailand",
+        "Population": 71697030,
+        "Capital": "Bangkok",
+        "Description": "A Southeast Asian country with diverse geography from mountains to plains to coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/thailand.png",
+          "flagColors": [
+            "#ED1C24",
+            "#FFFFFF",
+            "#241D4F"
+          ]
+        }
+      },
+      {
+        "Name": "Timor-Leste",
+        "Population": 1360596,
+        "Capital": "Dili",
+        "Description": "A small island nation with mountainous terrain. Climate is tropical with wet and dry seasons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/timor_leste.png",
+          "flagColors": [
+            "#DC143C",
+            "#FFFF00",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Turkey",
+        "Population": 85816199,
+        "Capital": "Ankara",
+        "Description": "A transcontinental country with diverse landscapes from coastlines to mountains. Climate varies from Mediterranean to continental.",
+        "Currency": "Turkish Lira (TRY)",
+        "Area": "Data not available",
+        "GDP": "1.01 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Hagia Sophia",
+          "Turkish Delight",
+          "Bosphorus",
+          "Grand Bazaar"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/turkey.png",
+          "flagColors": [
+            "#E30A17",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Turkmenistan",
+        "Population": 6196800,
+        "Capital": "Ashgabat",
+        "Description": "A Central Asian country largely covered by the Karakum Desert. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/turkmenistan.png",
+          "flagColors": [
+            "#00B04F",
+            "#CE1126",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "United Arab Emirates",
+        "Population": 9516871,
+        "Capital": "Abu Dhabi",
+        "Description": "A Gulf federation with desert interior and extensive coastline. Climate is arid with hot, humid summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/united_arab_emirates.png",
+          "flagColors": [
+            "#FF0000",
+            "#FFFFFF",
+            "#00732F"
+          ]
+        }
+      },
+      {
+        "Name": "Uzbekistan",
+        "Population": 35163944,
+        "Capital": "Tashkent",
+        "Description": "A Central Asian country with deserts, mountains, and the Aral Sea. Climate is continental arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/uzbekistan.png",
+          "flagColors": [
+            "#0099B5",
+            "#FFFFFF",
+            "#1EB53A"
+          ]
+        }
+      },
+      {
+        "Name": "Vietnam",
+        "Population": 98858950,
+        "Capital": "Hanoi",
+        "Description": "A Southeast Asian country with mountains, deltas, and extensive coastline. Climate is tropical with monsoons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/vietnam.png",
+          "flagColors": [
+            "#DA020E",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Yemen",
+        "Population": 34449825,
+        "Capital": "Sana'a",
+        "Description": "An Arabian Peninsula country with mountains, deserts, and Red Sea coastline. Climate is mostly arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/yemen.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Continent": "Europe",
+    "Area": "10,180,000 sq km",
+    "ContinentDesc": "A continent of peninsulas and islands, characterized by its long history, cultural diversity, and varied geography, including the Alps, the Mediterranean coastline, and vast plains.",
+    "Country": [
+      {
+        "Name": "Albania",
+        "Population": 2832439,
+        "Capital": "Tirana",
+        "Description": "A Balkan country with mountains and Adriatic coastline. Climate is Mediterranean along the coast and continental inland.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/albania.png",
+          "flagColors": [
+            "#E41E20",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Andorra",
+        "Population": 79824,
+        "Capital": "Andorra la Vella",
+        "Description": "A small mountainous principality in the Pyrenees. Climate is temperate with snowy winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/andorra.png",
+          "flagColors": [
+            "#10069F",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Austria",
+        "Population": 9120813,
+        "Capital": "Vienna",
+        "Description": "A landlocked country dominated by the Alps. Climate is temperate continental with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/austria.png",
+          "flagColors": [
+            "#ED2939",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Belarus",
+        "Population": 9498238,
+        "Capital": "Minsk",
+        "Description": "A landlocked country with forests, plains, and numerous lakes. Climate is continental with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/belarus.png",
+          "flagColors": [
+            "#C8313E",
+            "#00B04F"
+          ]
+        }
+      },
+      {
+        "Name": "Belgium",
+        "Population": 11686140,
+        "Capital": "Brussels",
+        "Description": "A small country with coastal plains and rolling hills. Climate is temperate oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/belgium.png",
+          "flagColors": [
+            "#000000",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Bosnia and Herzegovina",
+        "Population": 3210847,
+        "Capital": "Sarajevo",
+        "Description": "A Balkan country with mountains and limited coastline. Climate is continental with Mediterranean influences.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bosnia_and_herzegovina.png",
+          "flagColors": [
+            "#002395",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Bulgaria",
+        "Population": 6687717,
+        "Capital": "Sofia",
+        "Description": "A Balkan country with mountains, plains, and Black Sea coastline. Climate is temperate continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bulgaria.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#00966E",
+            "#D62612"
+          ]
+        }
+      },
+      {
+        "Name": "Croatia",
+        "Population": 3855641,
+        "Capital": "Zagreb",
+        "Description": "A country with Adriatic coastline, islands, and mountainous interior. Climate is Mediterranean along the coast.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/croatia.png",
+          "flagColors": [
+            "#FF0000",
+            "#FFFFFF",
+            "#171796"
+          ]
+        }
+      },
+      {
+        "Name": "Czech Republic",
+        "Population": 10827529,
+        "Capital": "Prague",
+        "Description": "A landlocked country with rolling plains and mountains. Climate is temperate continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/czech_republic.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#11457E",
+            "#D7141A"
+          ]
+        }
+      },
+      {
+        "Name": "Denmark",
+        "Population": 5910913,
+        "Capital": "Copenhagen",
+        "Description": "A Scandinavian country with peninsulas and islands. Climate is temperate oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/denmark.png",
+          "flagColors": [
+            "#C8102E",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Estonia",
+        "Population": 1322765,
+        "Capital": "Tallinn",
+        "Description": "A Baltic country with forests, lakes, and islands. Climate is temperate with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/estonia.png",
+          "flagColors": [
+            "#0072CE",
+            "#000000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Finland",
+        "Population": 5545475,
+        "Capital": "Helsinki",
+        "Description": "A Nordic country with forests, lakes, and Arctic regions. Climate is continental with long, cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/finland.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#003580"
+          ]
+        }
+      },
+      {
+        "Name": "France",
+        "Population": 64756584,
+        "Capital": "Paris",
+        "Description": "A country with diverse geography from coastlines to mountains. Climate varies from oceanic to Mediterranean.",
+        "Currency": "Euro (EUR)",
+        "Area": "643,801 sq km",
+        "GDP": "3.05 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Eiffel Tower",
+          "Wine & Cheese",
+          "Fashion",
+          "Louvre Museum"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/france.png",
+          "flagColors": [
+            "#0055A4",
+            "#FFFFFF",
+            "#EF4135"
+          ]
+        }
+      },
+      {
+        "Name": "Germany",
+        "Population": 83294633,
+        "Capital": "Berlin",
+        "Description": "A country with plains in the north and mountains in the south. Climate is temperate continental.",
+        "Currency": "Euro (EUR)",
+        "Area": "357,022 sq km",
+        "GDP": "4.53 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Oktoberfest",
+          "Autobahn",
+          "Neuschwanstein Castle",
+          "Engineering & Automobiles"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/germany.png",
+          "flagColors": [
+            "#000000",
+            "#DD0000",
+            "#FFCC00"
+          ]
+        }
+      },
+      {
+        "Name": "Greece",
+        "Population": 10413982,
+        "Capital": "Athens",
+        "Description": "A Mediterranean country with numerous islands and mountainous mainland. Climate is Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/greece.png",
+          "flagColors": [
+            "#0D5EAF",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Hungary",
+        "Population": 9676135,
+        "Capital": "Budapest",
+        "Description": "A landlocked country dominated by the Great Hungarian Plain. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/hungary.png",
+          "flagColors": [
+            "#CD212A",
+            "#FFFFFF",
+            "#436F4D"
+          ]
+        }
+      },
+      {
+        "Name": "Iceland",
+        "Population": 393396,
+        "Capital": "Reykjavik",
+        "Description": "A Nordic island with glaciers, geysers, and volcanic activity. Climate is subarctic oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/iceland.png",
+          "flagColors": [
+            "#003897",
+            "#FFFFFF",
+            "#D72828"
+          ]
+        }
+      },
+      {
+        "Name": "Ireland",
+        "Population": 5255017,
+        "Capital": "Dublin",
+        "Description": "An island nation with rolling hills and extensive coastline. Climate is temperate oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/ireland.png",
+          "flagColors": [
+            "#169B62",
+            "#FFFFFF",
+            "#FF883E"
+          ]
+        }
+      },
+      {
+        "Name": "Italy",
+        "Population": 58800000,
+        "Capital": "Rome",
+        "Description": "A peninsula with the Alps in the north and Mediterranean islands. Climate is Mediterranean.",
+        "Currency": "Euro (EUR)",
+        "Area": "301,340 sq km",
+        "GDP": "2.20 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Colosseum",
+          "Renaissance Art",
+          "Pizza & Pasta",
+          "Venice Canals"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/italy.png",
+          "flagColors": [
+            "#009246",
+            "#FFFFFF",
+            "#CE2B37"
+          ]
+        }
+      },
+      {
+        "Name": "Latvia",
+        "Population": 1830211,
+        "Capital": "Riga",
+        "Description": "A Baltic country with forests, plains, and coastline. Climate is temperate with cold winters.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/latvia.png",
+          "flagColors": [
+            "#9E3039",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Liechtenstein",
+        "Population": 39584,
+        "Capital": "Vaduz",
+        "Description": "A small Alpine principality between Austria and Switzerland. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/liechtenstein.png",
+          "flagColors": [
+            "#002B7F",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Lithuania",
+        "Population": 2718352,
+        "Capital": "Vilnius",
+        "Description": "A Baltic country with forests, lakes, and plains. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/lithuania.png",
+          "flagColors": [
+            "#FDB913",
+            "#006A44",
+            "#C1272D"
+          ]
+        }
+      },
+      {
+        "Name": "Luxembourg",
+        "Population": 654768,
+        "Capital": "Luxembourg City",
+        "Description": "A small landlocked country with rolling hills. Climate is temperate oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/luxembourg.png",
+          "flagColors": [
+            "#ED2939",
+            "#FFFFFF",
+            "#00A1DE"
+          ]
+        }
+      },
+      {
+        "Name": "Malta",
+        "Population": 535064,
+        "Capital": "Valletta",
+        "Description": "A small Mediterranean island nation. Climate is Mediterranean with hot, dry summers.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/malta.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#CF142B"
+          ]
+        }
+      },
+      {
+        "Name": "Moldova",
+        "Population": 2512758,
+        "Capital": "Chisinau",
+        "Description": "A landlocked country with rolling hills and plains. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/moldova.png",
+          "flagColors": [
+            "#0033A0",
+            "#FFFF00",
+            "#C8102E"
+          ]
+        }
+      },
+      {
+        "Name": "Monaco",
+        "Population": 36469,
+        "Capital": "Monaco",
+        "Description": "A small city-state on the French Riviera. Climate is Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/monaco.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Montenegro",
+        "Population": 626485,
+        "Capital": "Podgorica",
+        "Description": "A Balkan country with mountains and Adriatic coastline. Climate is Mediterranean along the coast.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/montenegro.png",
+          "flagColors": [
+            "#C40308",
+            "#D4AF37"
+          ]
+        }
+      },
+      {
+        "Name": "Netherlands",
+        "Population": 17590672,
+        "Capital": "Amsterdam",
+        "Description": "A low-lying country with much land below sea level. Climate is temperate oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/netherlands.png",
+          "flagColors": [
+            "#21468B",
+            "#FFFFFF",
+            "#AE1C28"
+          ]
+        }
+      },
+      {
+        "Name": "North Macedonia",
+        "Population": 2085679,
+        "Capital": "Skopje",
+        "Description": "A landlocked Balkan country with mountains and valleys. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/north_macedonia.png",
+          "flagColors": [
+            "#D20000",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Norway",
+        "Population": 5474360,
+        "Capital": "Oslo",
+        "Description": "A Scandinavian country known for fjords and mountains. Climate is temperate along the coast.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/norway.png",
+          "flagColors": [
+            "#EF2B2D",
+            "#FFFFFF",
+            "#002868"
+          ]
+        }
+      },
+      {
+        "Name": "Poland",
+        "Population": 37950802,
+        "Capital": "Warsaw",
+        "Description": "A country with plains and mountains along the southern border. Climate is temperate continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/poland.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#DC143C"
+          ]
+        }
+      },
+      {
+        "Name": "Portugal",
+        "Population": 10467366,
+        "Capital": "Lisbon",
+        "Description": "A country on the Iberian Peninsula with Atlantic coastline. Climate is Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/portugal.png",
+          "flagColors": [
+            "#046A38",
+            "#DA020E"
+          ]
+        }
+      },
+      {
+        "Name": "Romania",
+        "Population": 19015088,
+        "Capital": "Bucharest",
+        "Description": "A country with the Carpathian Mountains and Danube River. Climate is temperate continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/romania.png",
+          "flagColors": [
+            "#002B7F",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "San Marino",
+        "Population": 34017,
+        "Capital": "San Marino",
+        "Description": "A small mountainous microstate surrounded by Italy. Climate is Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/san_marino.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#5EB3F5"
+          ]
+        }
+      },
+      {
+        "Name": "Serbia",
+        "Population": 6834326,
+        "Capital": "Belgrade",
+        "Description": "A landlocked Balkan country with mountains and plains. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/serbia.png",
+          "flagColors": [
+            "#C6363C",
+            "#0C4076",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Slovakia",
+        "Population": 5795199,
+        "Capital": "Bratislava",
+        "Description": "A landlocked country with mountains and plains. Climate is continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/slovakia.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#0B4EA2",
+            "#EE1C25"
+          ]
+        }
+      },
+      {
+        "Name": "Slovenia",
+        "Population": 2119675,
+        "Capital": "Ljubljana",
+        "Description": "A small country with Alps, plains, and short Adriatic coastline. Climate varies from Alpine to Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/slovenia.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#FF0000",
+            "#0000FF"
+          ]
+        }
+      },
+      {
+        "Name": "Spain",
+        "Population": 47519628,
+        "Capital": "Madrid",
+        "Description": "A country on the Iberian Peninsula with diverse landscapes. Climate varies from oceanic to Mediterranean.",
+        "Currency": "Euro (EUR)",
+        "Area": "Data not available",
+        "GDP": "1.58 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Sagrada Familia",
+          "Flamenco",
+          "Paella",
+          "Bullfighting"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/spain.png",
+          "flagColors": [
+            "#AA151B",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Sweden",
+        "Population": 10549347,
+        "Capital": "Stockholm",
+        "Description": "A Scandinavian country with forests, lakes, and mountains. Climate is temperate in the south, subarctic in the north.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/sweden.png",
+          "flagColors": [
+            "#006AA7",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Switzerland",
+        "Population": 8796669,
+        "Capital": "Bern",
+        "Description": "A landlocked Alpine country with mountains and lakes. Climate is temperate but varies with altitude.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/switzerland.png",
+          "flagColors": [
+            "#FF0000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Ukraine",
+        "Population": 36744634,
+        "Capital": "Kyiv",
+        "Description": "A large country with plains, plateaus, and mountains. Climate is temperate continental.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/ukraine.png",
+          "flagColors": [
+            "#005BBB",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "United Kingdom",
+        "Population": 68265209,
+        "Capital": "London",
+        "Description": "An island nation with rolling hills and mountains. Climate is temperate oceanic.",
+        "Currency": "Pound Sterling (GBP)",
+        "Area": "243,610 sq km",
+        "GDP": "3.33 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Big Ben",
+          "Royal Family",
+          "Shakespeare",
+          "Premier League Football"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/united_kingdom.png",
+          "flagColors": [
+            "#012169",
+            "#FFFFFF",
+            "#C8102E"
+          ]
+        }
+      },
+      {
+        "Name": "Vatican City",
+        "Population": 825,
+        "Capital": "Vatican City",
+        "Description": "The world's smallest sovereign state within Rome. Climate is Mediterranean.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/vatican_city.png",
+          "flagColors": [
+            "#FFFF00",
+            "#FFFFFF"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Continent": "North America",
+    "Area": "24,709,000 sq km",
+    "ContinentDesc": "The third-largest continent, featuring a wide range of climates and biomes, from the Arctic ice caps in the north to the tropical rainforests in the south.",
+    "Country": [
+      {
+        "Name": "Antigua and Barbuda",
+        "Population": 93219,
+        "Capital": "St. John's",
+        "Description": "Twin Caribbean islands with beaches and coral reefs. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/antigua_and_barbuda.png",
+          "flagColors": [
+            "#CE1126",
+            "#0072C6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Bahamas",
+        "Population": 409984,
+        "Capital": "Nassau",
+        "Description": "An archipelago of over 700 islands and cays. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bahamas.png",
+          "flagColors": [
+            "#00778B",
+            "#FFFF00",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Barbados",
+        "Population": 281995,
+        "Capital": "Bridgetown",
+        "Description": "A Caribbean island with coral limestone terrain. Climate is tropical with wet and dry seasons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/barbados.png",
+          "flagColors": [
+            "#00267F",
+            "#FFFF00",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Belize",
+        "Population": 405272,
+        "Capital": "Belmopan",
+        "Description": "A Central American country with Caribbean coastline and jungle interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/belize.png",
+          "flagColors": [
+            "#003F87",
+            "#CE1126",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Canada",
+        "Population": 38781291,
+        "Capital": "Ottawa",
+        "Description": "The second-largest country with vast forests and Arctic regions. Climate is continental with cold winters.",
+        "Currency": "Canadian Dollar (CAD)",
+        "Area": "9,984,670 sq km",
+        "GDP": "2.12 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Niagara Falls",
+          "Ice Hockey",
+          "Maple Syrup",
+          "Rocky Mountains"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/canada.png",
+          "flagColors": [
+            "#FF0000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Costa Rica",
+        "Population": 5212173,
+        "Capital": "San José",
+        "Description": "A Central American country with Pacific and Caribbean coastlines. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/costa_rica.png",
+          "flagColors": [
+            "#002B7F",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Cuba",
+        "Population": 11000000,
+        "Capital": "Havana",
+        "Description": "A large Caribbean island with mountains and plains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/cuba.png",
+          "flagColors": [
+            "#002A8F",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Dominica",
+        "Population": 73040,
+        "Capital": "Roseau",
+        "Description": "A mountainous Caribbean island with rainforests. Climate is tropical with heavy rainfall.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/dominica.png",
+          "flagColors": [
+            "#006B3F",
+            "#FFFF00",
+            "#D90000"
+          ]
+        }
+      },
+      {
+        "Name": "Dominican Republic",
+        "Population": 11332972,
+        "Capital": "Santo Domingo",
+        "Description": "A Caribbean nation sharing Hispaniola island. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/dominican_republic.png",
+          "flagColors": [
+            "#002D62",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "El Salvador",
+        "Population": 6364943,
+        "Capital": "San Salvador",
+        "Description": "A small Central American country with volcanic mountains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/el_salvador.png",
+          "flagColors": [
+            "#0047AB",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Grenada",
+        "Population": 125438,
+        "Capital": "St. George's",
+        "Description": "A Caribbean island nation known as the 'Spice Isle'. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/grenada.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFF00",
+            "#007A5E"
+          ]
+        }
+      },
+      {
+        "Name": "Guatemala",
+        "Population": 18092026,
+        "Capital": "Guatemala City",
+        "Description": "A Central American country with mountains and rainforests. Climate is tropical with cooler highlands.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/guatemala.png",
+          "flagColors": [
+            "#4997D0",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Haiti",
+        "Population": 11724763,
+        "Capital": "Port-au-Prince",
+        "Description": "A Caribbean nation sharing Hispaniola island. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/haiti.png",
+          "flagColors": [
+            "#00209F",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Honduras",
+        "Population": 10593798,
+        "Capital": "Tegucigalpa",
+        "Description": "A Central American country with mountains and Caribbean coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/honduras.png",
+          "flagColors": [
+            "#0073CF",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Jamaica",
+        "Population": 2825544,
+        "Capital": "Kingston",
+        "Description": "A Caribbean island with mountains and coastal plains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/jamaica.png",
+          "flagColors": [
+            "#009639",
+            "#FFFF00",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Mexico",
+        "Population": 124574795,
+        "Capital": "Mexico City",
+        "Description": "A large country with diverse geography from deserts to rainforests. Climate varies from arid to tropical.",
+        "Currency": "Mexican Peso (MXN)",
+        "Area": "Data not available",
+        "GDP": "1.79 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Mayan Pyramids",
+          "Mariachi Music",
+          "Tequila",
+          "Day of the Dead"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/mexico.png",
+          "flagColors": [
+            "#006847",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Nicaragua",
+        "Population": 7046310,
+        "Capital": "Managua",
+        "Description": "A Central American country with lakes, volcanoes, and coastlines. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/nicaragua.png",
+          "flagColors": [
+            "#0067C6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Panama",
+        "Population": 4408581,
+        "Capital": "Panama City",
+        "Description": "A narrow country connecting North and South America. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/panama.png",
+          "flagColors": [
+            "#FFFFFF",
+            "#DA020E",
+            "#0073CE"
+          ]
+        }
+      },
+      {
+        "Name": "Saint Kitts and Nevis",
+        "Population": 47755,
+        "Capital": "Basseterre",
+        "Description": "Twin Caribbean islands with volcanic mountains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/saint_kitts_and_nevis.png",
+          "flagColors": [
+            "#009639",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Saint Lucia",
+        "Population": 180251,
+        "Capital": "Castries",
+        "Description": "A Caribbean island with volcanic peaks and rainforests. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/saint_lucia.png",
+          "flagColors": [
+            "#00A1C9",
+            "#FFFF00",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Saint Vincent and the Grenadines",
+        "Population": 103698,
+        "Capital": "Kingstown",
+        "Description": "A Caribbean nation of islands with volcanic terrain. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/saint_vincent_and_the_grenadines.png",
+          "flagColors": [
+            "#0072C6",
+            "#FFFF00",
+            "#009639"
+          ]
+        }
+      },
+      {
+        "Name": "Trinidad and Tobago",
+        "Population": 1534937,
+        "Capital": "Port of Spain",
+        "Description": "Twin Caribbean islands near Venezuela. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/trinidad_and_tobago.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "United States",
+        "Population": 339996563,
+        "Capital": "Washington, D.C.",
+        "Description": "A large country with extremely diverse geography and climates. Climate varies from arctic to tropical.",
+        "Currency": "US Dollar (USD)",
+        "Area": "9,833,520 sq km",
+        "GDP": "27.72 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Statue of Liberty",
+          "Hollywood",
+          "Silicon Valley",
+          "Grand Canyon"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/united_states.png",
+          "flagColors": [
+            "#B22234",
+            "#FFFFFF",
+            "#3C3B6E"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Continent": "Africa",
+    "Area": "30,368,609 sq km",
+    "ContinentDesc": "The second-largest continent, straddling the equator and home to the world's largest desert, the Sahara. Its diverse landscapes include tropical rainforests, vast savannas, and the Great Rift Valley.",
+    "Country": [
+      {
+        "Name": "Algeria",
+        "Population": 45606480,
+        "Capital": "Algiers",
+        "Description": "A North African country with Mediterranean coastline and Sahara Desert. Climate is Mediterranean along coast, arid inland.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/algeria.png",
+          "flagColors": [
+            "#006233",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Angola",
+        "Population": 36684202,
+        "Capital": "Luanda",
+        "Description": "A southwestern African country with Atlantic coastline and plateau interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/angola.png",
+          "flagColors": [
+            "#CE1126",
+            "#000000",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Benin",
+        "Population": 13712828,
+        "Capital": "Porto-Novo",
+        "Description": "A West African country with Atlantic coastline and savanna interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/benin.png",
+          "flagColors": [
+            "#008751",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Botswana",
+        "Population": 2675352,
+        "Capital": "Gaborone",
+        "Description": "A landlocked southern African country dominated by the Kalahari Desert. Climate is semiarid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/botswana.png",
+          "flagColors": [
+            "#00CBFF",
+            "#000000",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Burkina Faso",
+        "Population": 23251485,
+        "Capital": "Ouagadougou",
+        "Description": "A landlocked West African country with savanna and some desert. Climate is tropical with dry and wet seasons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/burkina_faso.png",
+          "flagColors": [
+            "#CE1126",
+            "#00B04F"
+          ]
+        }
+      },
+      {
+        "Name": "Burundi",
+        "Population": 13238559,
+        "Capital": "Gitega",
+        "Description": "A small landlocked East African country with mountains and lakes. Climate is tropical highland.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/burundi.png",
+          "flagColors": [
+            "#CE1126",
+            "#00B04F",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Cameroon",
+        "Population": 28647293,
+        "Capital": "Yaoundé",
+        "Description": "A Central African country with diverse geography from coast to mountains. Climate varies from tropical to semiarid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/cameroon.png",
+          "flagColors": [
+            "#007A5E",
+            "#CE1126",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Cape Verde",
+        "Population": 598682,
+        "Capital": "Praia",
+        "Description": "An island nation off West Africa with volcanic terrain. Climate is arid with moderate temperatures.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/cape_verde.png",
+          "flagColors": [
+            "#003893",
+            "#FFFFFF",
+            "#CF002C"
+          ]
+        }
+      },
+      {
+        "Name": "Central African Republic",
+        "Population": 5742315,
+        "Capital": "Bangui",
+        "Description": "A landlocked country with savanna and forest. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/central_african_republic.png",
+          "flagColors": [
+            "#003082",
+            "#FFFFFF",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Chad",
+        "Population": 18278568,
+        "Capital": "N'Djamena",
+        "Description": "A landlocked country with desert in the north and savanna in the south. Climate is tropical in south, desert in north.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/chad.png",
+          "flagColors": [
+            "#002664",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Comoros",
+        "Population": 852075,
+        "Capital": "Moroni",
+        "Description": "An island nation between Madagascar and Mozambique. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/comoros.png",
+          "flagColors": [
+            "#3D8E33",
+            "#FFFFFF",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Democratic Republic of the Congo",
+        "Population": 102262808,
+        "Capital": "Kinshasa",
+        "Description": "A large Central African country with rainforests and the Congo River. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/democratic_republic_of_the_congo.png",
+          "flagColors": [
+            "#007FFF",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Republic of the Congo",
+        "Population": 6106869,
+        "Capital": "Brazzaville",
+        "Description": "A Central African country with rainforests and Atlantic coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/republic_of_the_congo.png",
+          "flagColors": [
+            "#009639",
+            "#FFFF00",
+            "#DC143C"
+          ]
+        }
+      },
+      {
+        "Name": "Côte d'Ivoire",
+        "Population": 28873034,
+        "Capital": "Yamoussoukro",
+        "Description": "A West African country with Atlantic coastline and forest interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/c_te_d_ivoire.png",
+          "flagColors": [
+            "#CCCCCC"
+          ]
+        }
+      },
+      {
+        "Name": "Djibouti",
+        "Population": 1136455,
+        "Capital": "Djibouti City",
+        "Description": "A small East African country with Red Sea and Gulf of Aden coastlines. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/djibouti.png",
+          "flagColors": [
+            "#6AB2DD",
+            "#FFFFFF",
+            "#12AD2B"
+          ]
+        }
+      },
+      {
+        "Name": "Egypt",
+        "Population": 110996843,
+        "Capital": "Cairo",
+        "Description": "A North African country with the Nile River and vast deserts. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/egypt.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Equatorial Guinea",
+        "Population": 1714671,
+        "Capital": "Malabo",
+        "Description": "A Central African country with mainland and island territories. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/equatorial_guinea.png",
+          "flagColors": [
+            "#3E9A00",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Eritrea",
+        "Population": 3748901,
+        "Capital": "Asmara",
+        "Description": "A Red Sea country with highlands and coastal plains. Climate is hot, arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/eritrea.png",
+          "flagColors": [
+            "#12AD2B",
+            "#CE1126",
+            "#418FDE"
+          ]
+        }
+      },
+      {
+        "Name": "Eswatini",
+        "Population": 1210822,
+        "Capital": "Mbabane",
+        "Description": "A small landlocked southern African kingdom with mountains and valleys. Climate is temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/eswatini.png",
+          "flagColors": [
+            "#3E5EB9",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Ethiopia",
+        "Population": 126527060,
+        "Capital": "Addis Ababa",
+        "Description": "A landlocked East African country with highlands and the Great Rift Valley. Climate varies from tropical to temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/ethiopia.png",
+          "flagColors": [
+            "#078930",
+            "#FFFF00",
+            "#DA020E"
+          ]
+        }
+      },
+      {
+        "Name": "Gabon",
+        "Population": 2436566,
+        "Capital": "Libreville",
+        "Description": "A Central African country with Atlantic coastline and rainforests. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/gabon.png",
+          "flagColors": [
+            "#009639",
+            "#FFFF00",
+            "#3A75C4"
+          ]
+        }
+      },
+      {
+        "Name": "Gambia",
+        "Population": 2773168,
+        "Capital": "Banjul",
+        "Description": "A small West African country along the Gambia River. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/gambia.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#3A75C4"
+          ]
+        }
+      },
+      {
+        "Name": "Ghana",
+        "Population": 33475870,
+        "Capital": "Accra",
+        "Description": "A West African country with Atlantic coastline and forest interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/ghana.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFF00",
+            "#006B3F"
+          ]
+        }
+      },
+      {
+        "Name": "Guinea",
+        "Population": 14190612,
+        "Capital": "Conakry",
+        "Description": "A West African country with Atlantic coastline and mountainous interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/guinea.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFF00",
+            "#009460"
+          ]
+        }
+      },
+      {
+        "Name": "Guinea-Bissau",
+        "Population": 2150842,
+        "Capital": "Bissau",
+        "Description": "A small West African country with Atlantic coastline and islands. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/guinea_bissau.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFF00",
+            "#009E49"
+          ]
+        }
+      },
+      {
+        "Name": "Kenya",
+        "Population": 56215221,
+        "Capital": "Nairobi",
+        "Description": "An East African country with the Great Rift Valley and Indian Ocean coastline. Climate varies from tropical to arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/kenya.png",
+          "flagColors": [
+            "#000000",
+            "#CE1126",
+            "#006600"
+          ]
+        }
+      },
+      {
+        "Name": "Lesotho",
+        "Population": 2330318,
+        "Capital": "Maseru",
+        "Description": "A small landlocked kingdom completely surrounded by South Africa. Climate is temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/lesotho.png",
+          "flagColors": [
+            "#00209F",
+            "#FFFFFF",
+            "#009543"
+          ]
+        }
+      },
+      {
+        "Name": "Liberia",
+        "Population": 5418377,
+        "Capital": "Monrovia",
+        "Description": "A West African country with Atlantic coastline and forest interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/liberia.png",
+          "flagColors": [
+            "#002868",
+            "#FFFFFF",
+            "#BF0A30"
+          ]
+        }
+      },
+      {
+        "Name": "Libya",
+        "Population": 6888388,
+        "Capital": "Tripoli",
+        "Description": "A North African country largely covered by the Sahara Desert. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/libya.png",
+          "flagColors": [
+            "#E70013",
+            "#000000",
+            "#239E46"
+          ]
+        }
+      },
+      {
+        "Name": "Madagascar",
+        "Population": 30325732,
+        "Capital": "Antananarivo",
+        "Description": "A large island nation off East Africa with unique biodiversity. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/madagascar.png",
+          "flagColors": [
+            "#FC3D32",
+            "#FFFFFF",
+            "#007E3A"
+          ]
+        }
+      },
+      {
+        "Name": "Malawi",
+        "Population": 20931751,
+        "Capital": "Lilongwe",
+        "Description": "A landlocked East African country with Lake Malawi and mountains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/malawi.png",
+          "flagColors": [
+            "#000000",
+            "#CE1126",
+            "#21873D"
+          ]
+        }
+      },
+      {
+        "Name": "Mali",
+        "Population": 23293698,
+        "Capital": "Bamako",
+        "Description": "A landlocked West African country with desert in the north and savanna in the south. Climate is subtropical to arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/mali.png",
+          "flagColors": [
+            "#14B53A",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Mauritania",
+        "Population": 4862989,
+        "Capital": "Nouakchott",
+        "Description": "A West African country largely covered by the Sahara Desert. Climate is arid desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/mauritania.png",
+          "flagColors": [
+            "#00A651",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Mauritius",
+        "Population": 1300557,
+        "Capital": "Port Louis",
+        "Description": "An island nation in the Indian Ocean with volcanic mountains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/mauritius.png",
+          "flagColors": [
+            "#EA3C53",
+            "#FFFF00",
+            "#00A04D"
+          ]
+        }
+      },
+      {
+        "Name": "Morocco",
+        "Population": 37772756,
+        "Capital": "Rabat",
+        "Description": "A North African country with Atlantic and Mediterranean coastlines and Atlas Mountains. Climate varies from Mediterranean to desert.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/morocco.png",
+          "flagColors": [
+            "#C1272D",
+            "#006233"
+          ]
+        }
+      },
+      {
+        "Name": "Mozambique",
+        "Population": 33897354,
+        "Capital": "Maputo",
+        "Description": "A southeastern African country with extensive Indian Ocean coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/mozambique.png",
+          "flagColors": [
+            "#009639",
+            "#000000",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Namibia",
+        "Population": 2604172,
+        "Capital": "Windhoek",
+        "Description": "A southwestern African country with the Namib Desert and Atlantic coastline. Climate is arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/namibia.png",
+          "flagColors": [
+            "#003580",
+            "#FFFF00",
+            "#C8102E"
+          ]
+        }
+      },
+      {
+        "Name": "Niger",
+        "Population": 27202843,
+        "Capital": "Niamey",
+        "Description": "A landlocked West African country largely covered by the Sahara Desert. Climate is arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/niger.png",
+          "flagColors": [
+            "#E05206",
+            "#FFFFFF",
+            "#0DB02B"
+          ]
+        }
+      },
+      {
+        "Name": "Nigeria",
+        "Population": 230000000,
+        "Capital": "Abuja",
+        "Description": "A large West African country with diverse geography from coast to savanna. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/nigeria.png",
+          "flagColors": [
+            "#008751",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Rwanda",
+        "Population": 14256567,
+        "Capital": "Kigali",
+        "Description": "A small landlocked East African country known as the 'Land of a Thousand Hills'. Climate is temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/rwanda.png",
+          "flagColors": [
+            "#00A1DE",
+            "#FFFF00",
+            "#20603D"
+          ]
+        }
+      },
+      {
+        "Name": "São Tomé and Príncipe",
+        "Population": 231856,
+        "Capital": "São Tomé",
+        "Description": "A small island nation in the Gulf of Guinea. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/s_o_tom__and_pr_ncipe.png",
+          "flagColors": [
+            "#12AD2B",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Senegal",
+        "Population": 18384660,
+        "Capital": "Dakar",
+        "Description": "A West African country with Atlantic coastline and savanna interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/senegal.png",
+          "flagColors": [
+            "#00853F",
+            "#FFFF00",
+            "#E31B23"
+          ]
+        }
+      },
+      {
+        "Name": "Seychelles",
+        "Population": 107660,
+        "Capital": "Victoria",
+        "Description": "An island nation in the Indian Ocean with granite and coral islands. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/seychelles.png",
+          "flagColors": [
+            "#003F87",
+            "#FFFF00",
+            "#D62718"
+          ]
+        }
+      },
+      {
+        "Name": "Sierra Leone",
+        "Population": 8791092,
+        "Capital": "Freetown",
+        "Description": "A West African country with Atlantic coastline and mountainous interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/sierra_leone.png",
+          "flagColors": [
+            "#1EB53A",
+            "#FFFFFF",
+            "#0072C6"
+          ]
+        }
+      },
+      {
+        "Name": "Somalia",
+        "Population": 18143378,
+        "Capital": "Mogadishu",
+        "Description": "A Horn of Africa country with extensive coastline and arid interior. Climate is arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/somalia.png",
+          "flagColors": [
+            "#4189DD",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "South Africa",
+        "Population": 60000000,
+        "Capital": "Pretoria, Cape Town, Bloemfontein",
+        "Description": "A southern African country with diverse landscapes and three capital cities. Climate varies from Mediterranean to subtropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/south_africa.png",
+          "flagColors": [
+            "#000000",
+            "#FFFF00",
+            "#007A4D"
+          ]
+        }
+      },
+      {
+        "Name": "South Sudan",
+        "Population": 11088796,
+        "Capital": "Juba",
+        "Description": "A landlocked East African country with the White Nile and vast wetlands. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/south_sudan.png",
+          "flagColors": [
+            "#000000",
+            "#FFFFFF",
+            "#DA020E"
+          ]
+        }
+      },
+      {
+        "Name": "Sudan",
+        "Population": 48109006,
+        "Capital": "Khartoum",
+        "Description": "A large North African country with the Nile River and vast deserts. Climate is arid.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/sudan.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#000000"
+          ]
+        }
+      },
+      {
+        "Name": "Tanzania",
+        "Population": 65497748,
+        "Capital": "Dodoma",
+        "Description": "An East African country with Mount Kilimanjaro and extensive coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/tanzania.png",
+          "flagColors": [
+            "#00A651",
+            "#FFFF00",
+            "#1EB53A"
+          ]
+        }
+      },
+      {
+        "Name": "Togo",
+        "Population": 8848699,
+        "Capital": "Lomé",
+        "Description": "A small West African country with Atlantic coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/togo.png",
+          "flagColors": [
+            "#006A4E",
+            "#FFFF00",
+            "#D21034"
+          ]
+        }
+      },
+      {
+        "Name": "Tunisia",
+        "Population": 12458223,
+        "Capital": "Tunis",
+        "Description": "A North African country with Mediterranean coastline and Sahara Desert. Climate is Mediterranean in north, arid in south.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/tunisia.png",
+          "flagColors": [
+            "#E70013",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Uganda",
+        "Population": 48582334,
+        "Capital": "Kampala",
+        "Description": "A landlocked East African country with lakes and mountains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/uganda.png",
+          "flagColors": [
+            "#000000",
+            "#FFFF00",
+            "#D90000"
+          ]
+        }
+      },
+      {
+        "Name": "Zambia",
+        "Population": 20017675,
+        "Capital": "Lusaka",
+        "Description": "A landlocked southern African country with plateaus and the Zambezi River. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/zambia.png",
+          "flagColors": [
+            "#198A00",
+            "#DE2010",
+            "#EF7D00"
+          ]
+        }
+      },
+      {
+        "Name": "Zimbabwe",
+        "Population": 16320537,
+        "Capital": "Harare",
+        "Description": "A landlocked southern African country with plateaus and the Zambezi River. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/zimbabwe.png",
+          "flagColors": [
+            "#009639",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Continent": "South America",
+    "Area": "17,840,000 sq km",
+    "ContinentDesc": "A diverse continent located mostly in the Southern Hemisphere, known for its iconic Andes Mountains and the vast Amazon rainforest and river basin. The climate ranges from tropical and humid to arid and subantarctic.",
+    "Country": [
+      {
+        "Name": "Argentina",
+        "Population": 46000000,
+        "Capital": "Buenos Aires",
+        "Description": "The second-largest South American country with Andes Mountains and Pampas plains. Climate is temperate with regional variations.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/argentina.png",
+          "flagColors": [
+            "#74ACDF",
+            "#FFFFFF",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Bolivia",
+        "Population": 12388571,
+        "Capital": "Sucre",
+        "Description": "A landlocked country with the Andes Mountains and Amazon basin. Climate varies from tropical to polar.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/bolivia.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFF00",
+            "#007A33"
+          ]
+        }
+      },
+      {
+        "Name": "Brazil",
+        "Population": 216000000,
+        "Capital": "Brasília",
+        "Description": "The largest South American country with the Amazon rainforest and extensive coastline. Climate is mostly tropical.",
+        "Currency": "Brazilian Real (BRL)",
+        "Area": "8,515,767 sq km",
+        "GDP": "2.13 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Amazon Rainforest",
+          "Carnival",
+          "Football",
+          "Christ the Redeemer"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/brazil.png",
+          "flagColors": [
+            "#009739",
+            "#FFFF00",
+            "#002776"
+          ]
+        }
+      },
+      {
+        "Name": "Chile",
+        "Population": 19629590,
+        "Capital": "Santiago",
+        "Description": "A long, narrow country along the Pacific coast with diverse climates. Climate varies from desert to subantarctic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/chile.png",
+          "flagColors": [
+            "#0039A6",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Colombia",
+        "Population": 52085168,
+        "Capital": "Bogotá",
+        "Description": "A country with Pacific and Caribbean coastlines and Andes Mountains. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/colombia.png",
+          "flagColors": [
+            "#FFFF00",
+            "#003893",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Ecuador",
+        "Population": 18190484,
+        "Capital": "Quito",
+        "Description": "A country straddling the equator with Andes Mountains and Amazon rainforest. Climate varies with altitude.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/ecuador.png",
+          "flagColors": [
+            "#FFFF00",
+            "#0072CE",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "French Guiana",
+        "Population": 312155,
+        "Capital": "Cayenne",
+        "Description": "An overseas territory of France with Amazon rainforest and Atlantic coastline. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/french_guiana.png",
+          "flagColors": [
+            "#0055A4",
+            "#FFFFFF",
+            "#EF4135"
+          ]
+        }
+      },
+      {
+        "Name": "Guyana",
+        "Population": 813834,
+        "Capital": "Georgetown",
+        "Description": "A country with Atlantic coastline and Amazon rainforest interior. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/guyana.png",
+          "flagColors": [
+            "#009E49",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Paraguay",
+        "Population": 6861524,
+        "Capital": "Asunción",
+        "Description": "A landlocked country with rivers and plains. Climate is subtropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/paraguay.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#0038A8"
+          ]
+        }
+      },
+      {
+        "Name": "Peru",
+        "Population": 33715471,
+        "Capital": "Lima",
+        "Description": "A country with Pacific coastline, Andes Mountains, and Amazon rainforest. Climate varies from arid to tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/peru.png",
+          "flagColors": [
+            "#D91023",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Suriname",
+        "Population": 623236,
+        "Capital": "Paramaribo",
+        "Description": "A small country with Atlantic coastline and Amazon rainforest. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/suriname.png",
+          "flagColors": [
+            "#377E3F",
+            "#FFFFFF",
+            "#B40A2D"
+          ]
+        }
+      },
+      {
+        "Name": "Uruguay",
+        "Population": 3423108,
+        "Capital": "Montevideo",
+        "Description": "A small country with Atlantic coastline and rolling plains. Climate is temperate.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/uruguay.png",
+          "flagColors": [
+            "#0038A8",
+            "#FFFFFF",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Venezuela",
+        "Population": 28838499,
+        "Capital": "Caracas",
+        "Description": "A country with Caribbean coastline, Andes Mountains, and Amazon basin. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/venezuela.png",
+          "flagColors": [
+            "#FFFF00",
+            "#00247D",
+            "#CF142B"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Continent": "Australia/Oceania",
+    "Area": "8,525,989 sq km",
+    "ContinentDesc": "The smallest and flattest continent, comprising the mainland of Australia and thousands of islands across the Pacific Ocean. Its geography includes vast deserts, mountain ranges, and volcanic islands.",
+    "Country": [
+      {
+        "Name": "Australia",
+        "Population": 26000000,
+        "Capital": "Canberra",
+        "Description": "A continent-country with diverse landscapes from deserts to rainforests. Climate varies widely by region.",
+        "Currency": "Australian Dollar (AUD)",
+        "Area": "7,692,024 sq km",
+        "GDP": "1.69 trillion USD (2023 est.)",
+        "FamousFor": [
+          "Great Barrier Reef",
+          "Sydney Opera House",
+          "Outback",
+          "Kangaroos"
+        ],
+        "Flag": {
+          "flagURL": "/images/flags/australia.png",
+          "flagColors": [
+            "#012169",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Fiji",
+        "Population": 924610,
+        "Capital": "Suva",
+        "Description": "An island nation with over 300 islands featuring volcanic terrain and coral reefs. Climate is tropical oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/fiji.png",
+          "flagColors": [
+            "#68BFE5",
+            "#FFFFFF",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Kiribati",
+        "Population": 133515,
+        "Capital": "Tarawa",
+        "Description": "A Pacific island nation of coral atolls spread across a vast ocean area. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/kiribati.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFF00",
+            "#0052CC"
+          ]
+        }
+      },
+      {
+        "Name": "Marshall Islands",
+        "Population": 42050,
+        "Capital": "Majuro",
+        "Description": "A Pacific island nation of coral atolls and volcanic islands. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/marshall_islands.png",
+          "flagColors": [
+            "#003893",
+            "#FFFFFF",
+            "#FF9500"
+          ]
+        }
+      },
+      {
+        "Name": "Micronesia",
+        "Population": 114164,
+        "Capital": "Palikir",
+        "Description": "A Pacific island nation of over 600 islands with volcanic and coral formations. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/micronesia.png",
+          "flagColors": [
+            "#6797D6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Nauru",
+        "Population": 12668,
+        "Capital": "Yaren",
+        "Description": "A small Pacific island nation with phosphate mining history. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/nauru.png",
+          "flagColors": [
+            "#002B7F",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "New Zealand",
+        "Population": 5228100,
+        "Capital": "Wellington",
+        "Description": "An island nation with mountainous terrain, fjords, and temperate climate. Climate is temperate oceanic.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/new_zealand.png",
+          "flagColors": [
+            "#012169",
+            "#FFFFFF",
+            "#CC142B"
+          ]
+        }
+      },
+      {
+        "Name": "Palau",
+        "Population": 18055,
+        "Capital": "Ngerulmud",
+        "Description": "A Pacific island nation with volcanic islands and coral atolls. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/palau.png",
+          "flagColors": [
+            "#4AADD6",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Papua New Guinea",
+        "Population": 10142619,
+        "Capital": "Port Moresby",
+        "Description": "A country occupying half of New Guinea island with mountainous terrain and rainforests. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/papua_new_guinea.png",
+          "flagColors": [
+            "#CE1126",
+            "#000000",
+            "#FFFF00"
+          ]
+        }
+      },
+      {
+        "Name": "Samoa",
+        "Population": 205557,
+        "Capital": "Apia",
+        "Description": "A Polynesian island nation with volcanic mountains and coral reefs. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/samoa.png",
+          "flagColors": [
+            "#CE1126",
+            "#FFFFFF",
+            "#002868"
+          ]
+        }
+      },
+      {
+        "Name": "Solomon Islands",
+        "Population": 740424,
+        "Capital": "Honiara",
+        "Description": "A Pacific island nation of nearly 1,000 islands with volcanic and coral formations. Climate is tropical.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/solomon_islands.png",
+          "flagColors": [
+            "#0052CC",
+            "#FFFF00",
+            "#215B33"
+          ]
+        }
+      },
+      {
+        "Name": "Tonga",
+        "Population": 107773,
+        "Capital": "Nuku'alofa",
+        "Description": "A Polynesian kingdom of over 170 islands with volcanic and coral formations. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/tonga.png",
+          "flagColors": [
+            "#C8102E",
+            "#FFFFFF"
+          ]
+        }
+      },
+      {
+        "Name": "Tuvalu",
+        "Population": 11396,
+        "Capital": "Funafuti",
+        "Description": "A small Pacific island nation of coral atolls with very low elevation. Climate is tropical marine.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/tuvalu.png",
+          "flagColors": [
+            "#418FDE",
+            "#FFFF00",
+            "#CE1126"
+          ]
+        }
+      },
+      {
+        "Name": "Vanuatu",
+        "Population": 334506,
+        "Capital": "Port Vila",
+        "Description": "A Pacific archipelago of volcanic islands with mountainous terrain. Climate is tropical with cyclone seasons.",
+        "Currency": "Data not available",
+        "Area": "Data not available",
+        "GDP": "Data not available",
+        "FamousFor": [],
+        "Flag": {
+          "flagURL": "/images/flags/vanuatu.png",
+          "flagColors": [
+            "#CE1126",
+            "#000000",
+            "#FFFF00"
+          ]
+        }
+      }
+    ]
+  }
+]
